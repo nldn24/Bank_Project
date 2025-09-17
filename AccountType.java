@@ -1,15 +1,9 @@
-package _06_Proje.Bank_Project;
+
 
 public enum AccountType {
 
+    // TODO Bu Class'da bir degisiklik yapmaniza gerek yok
     CHECKING,   // vadesiz hesap
     SAVINGS,    // tasarruf hesabı
     CREDIT      // kredi hesabı
-    ;
-
-    @Override
-    public String toString() {
-        return "AccountType{}";
-    }
 }
-
